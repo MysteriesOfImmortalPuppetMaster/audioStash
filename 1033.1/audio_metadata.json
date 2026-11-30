@@ -1,0 +1,31 @@
+{
+    "folder": "1033.1",
+    "audio_files": [
+        {
+            "file": "1033.1_1.webm",
+            "duration": 28.38
+        },
+        {
+            "file": "1033.1_2.webm",
+            "duration": 23.02
+        },
+        {
+            "file": "1033.1_3.webm",
+            "duration": 26.3
+        },
+        {
+            "file": "1033.1_4.webm",
+            "duration": 22.12
+        },
+        {
+            "file": "1033.1_5.webm",
+            "duration": 26.23
+        },
+        {
+            "file": "1033.1_6.webm",
+            "duration": 17.38
+        }
+    ],
+    "total_files": 6,
+    "total_duration": 143.43
+}
