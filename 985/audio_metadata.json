@@ -163,7 +163,7 @@
         },
         {
             "file": "985_41.webm",
-            "duration": 24.02
+            "duration": 24.12
         },
         {
             "file": "985_42.webm",
@@ -207,5 +207,5 @@
         }
     ],
     "total_files": 51,
-    "total_duration": 1205.6
+    "total_duration": 1205.7
 }
